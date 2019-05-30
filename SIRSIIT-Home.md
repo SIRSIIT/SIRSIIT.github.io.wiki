@@ -1,3 +1,3 @@
 # Welcome to the SIRSIIT.github.io wiki!
 
-## [Universal Robot](UR5-Robot.md)
+## [Universal Robot](docs/UR5-Robot.md)

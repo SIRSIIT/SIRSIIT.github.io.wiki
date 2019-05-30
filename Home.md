@@ -1,3 +1,3 @@
 # Welcome to the SIRSIIT.github.io wiki!
-## [Universal Robot](docs/UR5)
+## [Universal Robot](UR5)
 ## [ATI](ATI)

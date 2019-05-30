@@ -1,3 +1,6 @@
 # Universal Robots UR5
 
-## Requirements
+## Requirements:
+```
+git clone https://github.com/ros-industrial/ur_modern_driver.git
+```

@@ -4,4 +4,4 @@
 ## [KUKA iiwa](KUKA)
 ## [Franka Panda](Franka)
 ## [ATI](ATI)
-## [Force Dimension Haptics](Haptic)
+## [Force Dimension Haptic Devices](Haptic)

@@ -1,7 +1,7 @@
 # SIRSIIT
 ## [ROS](ROS)
 ## [Universal Robot](UR5)
-## KUKA iiwa
+## [KUKA iiwa](KUKA)
 ## [Franka Panda](Franka)
 ## [ATI](ATI)
-## Force Dimension Haptics
+## [Force Dimension Haptics](Haptic)

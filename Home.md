@@ -5,3 +5,4 @@
 ## [Franka Panda](Franka)
 ## [ATI](ATI)
 ## [Force Dimension Haptic Devices](Haptic)
+## [Pisa/IIT Hand](Pisa)

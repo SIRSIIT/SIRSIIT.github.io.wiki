@@ -36,7 +36,7 @@ strictness: 1"
 ```
 Be sure to stop the currently running controller either before or in the same call as you start a new one, otherwise it will fail.
 
-The position based controller should stay closer to the commanded path, while the velocity based react faster (trajectory execution start within 50-70 ms, while it is in the 150-180ms range for the position_based. Usage without ros_control as well as the old driver is also in the 170ms range, as mentioned at my lightning talk @ ROSCon 2013).
+The position based controller should stay closer to the commanded path, while the velocity based react faster (trajectory execution start within 50-70 ms, while it is in the 150-180ms range for the position_based. Usage without ros_control as well as the old driver is also in the 170ms range).
 
 **Note** that the PID values are not optimally tweaked as of this moment.
 

@@ -21,8 +21,37 @@ roslaunch ur5_moveit_config moveit_rviz.launch config:=true
 ```
 If you would like to use the ros_control-based approach, use the launch file ur5_ros_control.launch instead of ur5_bringup.launch.
 
-Note: If you are using the ros_control-based approach you will need 2 packages that can be found in the ur_driver package. If you do not have the ur_driver package in your workspace simply copy these packages into your workspace /src folder:
+**Note**: If you are using the ros_control-based approach you will need 2 packages that can be found in the ur_driver package. If you do not have the ur_driver package in your workspace simply copy these packages into your workspace /src folder:
 ```
 ur5_moveit_config
 ur_description
+```
+The driver currently supports two position trajectory controllers; a position based and a velocity based. They are both loaded via the launch file, but only one of them can be running at the same time. By default the velocity based controller is started. You can switch controller by calling the appropriate service:
+```
+rosservice call /universal_robot/controller_manager/switch_controller "start_controllers:
+- 'vel_based_pos_traj_controller'
+stop_controllers:
+- 'pos_based_pos_traj_controller'
+strictness: 1"
+```
+Be sure to stop the currently running controller either before or in the same call as you start a new one, otherwise it will fail.
+
+The position based controller should stay closer to the commanded path, while the velocity based react faster (trajectory execution start within 50-70 ms, while it is in the 150-180ms range for the position_based. Usage without ros_control as well as the old driver is also in the 170ms range, as mentioned at my lightning talk @ ROSCon 2013).
+
+**Note** that the PID values are not optimally tweaked as of this moment.
+
+To use ros_control together with MoveIt, be sure to add the desired controller to the controllers.yaml in the ur5_moveit_config/config folder. Add the following:
+```
+controller_list:
+ - name: /vel_based_pos_traj_controller #or /pos_based_pos_traj_controller
+   action_ns: follow_joint_trajectory
+   type: FollowJointTrajectory
+   default: true
+   joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
 ```

@@ -8,7 +8,7 @@ git clone https://github.com/ros-industrial/ur_modern_driver.git
 ## Usage:
 If you would like to run this package to connect to the hardware, you only need to run the following launch file.
 ```
-roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=ROBOT_IP_ADDRESS [172.31.1.87]
+roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=172.31.1.87
 ```
 The above launch file makes calls to both roscore and the launch file to the ur5_description so that ROS's parameter server has information on your robot arm. If you do not have your ur_description installed please do so via:
 ```

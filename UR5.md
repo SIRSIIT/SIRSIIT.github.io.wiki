@@ -10,6 +10,10 @@ If you would like to run this package to connect to the hardware, you only need 
 ```
 roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=172.31.1.87
 ```
+or
+```
+roslaunch ur_modern_driver ur5_ros_control.launch robot_ip:=172.31.1.87
+```
 The above launch file makes calls to both roscore and the launch file to the ur5_description so that ROS's parameter server has information on your robot arm. If you do not have your ur_description installed please do so via:
 ```
 sudo apt install ros-<distro>-ur-description

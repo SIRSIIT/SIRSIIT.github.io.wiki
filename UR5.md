@@ -59,3 +59,9 @@ controller_list:
       - wrist_2_joint
       - wrist_3_joint
 ```
+## rqt_plot
+Command:
+```
+/vel_based_pos_traj_controller/state/desired/velocities[i]
+/vel_based_pos_traj_controller/state/actual/velocities[i]
+```

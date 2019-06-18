@@ -70,10 +70,10 @@ Command:
 Command:
 ```
 rostopic pub -1 /joint_group_vel_controller/command std_msgs/Float64MultiArray "layout: 
-dim:
-label: ''
-size: 0
-stride: 0
-data_offset: 0
+  dim:
+  - label: ''
+    size: 0
+    stride: 0
+  data_offset: 0
 data: [0.1, 0.0,0.0,0.0,0.0,0.0]"
 ```

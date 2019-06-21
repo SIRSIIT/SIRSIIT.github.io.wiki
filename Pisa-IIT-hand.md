@@ -13,9 +13,10 @@ git clone git@github.com:SIRSIIT/qbAPI.git
 cd qbAPI/src
 make
 cd ../..
-cd qbmove/src
+cd qbadmin/src
 make
-
+cd ../bin_unix/
+./qbadmin 1 -z
 ```
 
 ## Running the hand:

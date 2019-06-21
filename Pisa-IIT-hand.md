@@ -16,8 +16,11 @@ cd ../..
 cd qbadmin/src
 make
 cd ../bin_unix/
-./qbadmin 1 -z
+./qbadmin -p
 ```
+- ensure it's in Control Mode: Current 
+- remember hand ID
+- zero it: ```  ./qbadmin 1 -z ```
 
 ## Running the hand:
 Check [here](https://github.com/SIRSIIT/qb_interface_node)

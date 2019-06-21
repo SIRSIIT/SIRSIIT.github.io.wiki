@@ -4,6 +4,13 @@ get the iit modified package:
 git clone git@github.com:SIRSIIT/qb_interface_node.git
 catkin build 
 ```
+
+## Getting old qb tools
+```
+git clone git@github.com:SIRSIIT/qbadmin.git
+git clone git@github.com:SIRSIIT/qbAPI.git
+```
+
 ## Running the hand:
 Check [here](https://github.com/SIRSIIT/qb_interface_node)
 

@@ -9,6 +9,13 @@ catkin build
 ```
 git clone git@github.com:SIRSIIT/qbadmin.git
 git clone git@github.com:SIRSIIT/qbAPI.git
+
+cd qbAPI/src
+make
+cd ../..
+cd qbmove/src
+make
+
 ```
 
 ## Running the hand:

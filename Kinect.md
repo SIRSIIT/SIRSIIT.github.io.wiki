@@ -1,4 +1,4 @@
-## Install libfreenect 
+## Install libfreenect2 
 
 from [here](https://github.com/OpenKinect/libfreenect2#protonect-complains-about-no-device-connected-or-failure-opening-device).
 

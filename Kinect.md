@@ -1,0 +1,7 @@
+## Install libfreenect 
+
+from [here](https://github.com/OpenKinect/libfreenect2#protonect-complains-about-no-device-connected-or-failure-opening-device).
+
+## Install cuda
+
+from [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).

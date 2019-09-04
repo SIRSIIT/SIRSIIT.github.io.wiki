@@ -1,4 +1,4 @@
-# Requirements
+# Requirements:
 
 ## Setting up the Arduino Software
 
@@ -30,6 +30,21 @@ This is the path to your 'Arduino' folder.
 ```
 ~/Arduino/
 ```
+
+## Install XCTU
+
+By default, access to the serial and USB ports in Linux is restricted to root and dialout group users. To
+access your XBee devices and use XCTU to communicate with them, your Linux user must belong to
+this group.
+To add your Linux user to the dialout group:
+1. Open a terminal console and execute this command:
+```
+sudo usermod -a -G dialout <user>
+```
+where <user> is the user you want to add to the dialout group.
+2. Log out and log in again with your user in the system.
+
+3. Download and install [XCTU for Linux X64](https://www.digi.com/download/xctu-linux-x64).
 
 # Usage:
 

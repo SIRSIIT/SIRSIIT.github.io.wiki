@@ -69,9 +69,10 @@ The XBee and the FTDI port share a hardware serial port. This means that you can
 
 ## Command via XBees
 
-* Plug the XBee # 2  module ```X_PC``` to the Xbee USB adapter as shown in the following figure.
+* Connect the XBee #2 module ```X_PC``` to the Xbee USB adapter as shown in the following figure and plug it to the PC.
+![alt text](https://cdn.sparkfun.com/assets/learn_tutorials/2/2/3/xbee-orientation.png)
 
-* Open a terminal and type
+* Run XCTU. Open a terminal and type
 ```
 cd /opt/Digi/XCTU-NG
 

@@ -68,3 +68,12 @@ The XBee and the FTDI port share a hardware serial port. This means that you can
 * Plug the external battery to the board
 
 ## Command via XBees
+
+* Plug the XBee # 2  module ```X_PC``` to the Xbee USB adapter as shown in the following figure.
+
+* Open a terminal and type
+```
+cd /opt/Digi/XCTU-NG
+
+sudo ./XCTU.desktop
+```

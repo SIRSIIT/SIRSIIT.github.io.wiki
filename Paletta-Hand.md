@@ -22,8 +22,8 @@ ttyUSB0
 ## Setting up the InterbotiX Tools and Libraries
 
 First download the Tools and Libraries ZIP file. In this .zip file, there will be two folders:
-* ***libraries*** -this folder contains libraries that will add functionality to your Arduino.
-* ***hardware***-this folder contains the hardware definitions that the Arduino IDE needs to communicate with the ArbotiX-M
+* ***libraries*** -> this folder contains libraries that will add functionality to your Arduino.
+* ***hardware*** -> this folder contains the hardware definitions that the Arduino IDE needs to communicate with the ArbotiX-M
 
 To install these files you will move these 2 folders into your 'Arduino' user folder. This is NOT the folder where the Arduino IDE itself is located. 
 This is the path to your 'Arduino' folder.

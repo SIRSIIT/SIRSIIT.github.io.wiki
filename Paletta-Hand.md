@@ -42,6 +42,7 @@ To add your Linux user to the dialout group:
 sudo usermod -a -G dialout <user>
 ```
 where <user> is the user you want to add to the dialout group.
+
 2. Log out and log in again with your user in the system.
 
 3. Download and install [XCTU for Linux X64](https://www.digi.com/download/xctu-linux-x64).

@@ -82,10 +82,10 @@ Once you have set the board and serial port, go to
 Tools ->Serial Monitor
 ```
 * Now you are ready to command the gripper:
- - Sending a serial command of "C or c" will close the gripper
- - The gripper stops at the contact (predefined threshold)
- - Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
- - Sending a serial command of "O or o" opens the gripper
+  * Sending a serial command of "C or c" will close the gripper
+  * The gripper stops at the contact (predefined threshold)
+  * Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
+  * Sending a serial command of "O or o" opens the gripper
 
 ## Command via XBees
 

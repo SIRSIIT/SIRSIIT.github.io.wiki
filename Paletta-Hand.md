@@ -22,8 +22,8 @@ ttyUSB0
 ## Setting up the InterbotiX Tools and Libraries
 
 First download the Tools and Libraries ZIP file. In this .zip file, there will be two folders:
-* ***libraries*** -> this folder contains libraries that will add functionality to your Arduino.
-* ***hardware*** -> this folder contains the hardware definitions that the Arduino IDE needs to communicate with the ArbotiX-M
+* **libraries** -> this folder contains libraries that will add functionality to your Arduino.
+* **hardware** -> this folder contains the hardware definitions that the Arduino IDE needs to communicate with the ArbotiX-M
 
 To install these files you will move these 2 folders into your 'Arduino' user folder. This is NOT the folder where the Arduino IDE itself is located. 
 This is the path to your 'Arduino' folder.
@@ -81,11 +81,11 @@ Once you have set the board and serial port, go to
 ```
 Tools ->Serial Monitor
 ```
-* Now you are ready to command the gripper.
-- Sending a serial command of "C or c" will close the gripper
-- The gripper stops at the contact (predefined threshold)
-- Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
-- Sending a serial command of "O or o" opens the gripper
+* Now you are ready to command the gripper:
+ - Sending a serial command of "C or c" will close the gripper
+ - The gripper stops at the contact (predefined threshold)
+ - Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
+ - Sending a serial command of "O or o" opens the gripper
 
 ## Command via XBees
 

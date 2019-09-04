@@ -99,3 +99,22 @@ cd /opt/Digi/XCTU-NG
 
 sudo ./XCTU.desktop
 ```
+
+* Press the button ```Discover radio modules connected``` and select the appropriate communication port. 
+![alt text](https://spin.atomicobject.com/wp-content/uploads/20160628125532/XBee_discover_devices-590x542.png)
+
+The application will start to look for different devices connected. Once it will find the XBee module named ```X_PC```, click on ```Add selected device```.
+
+* Ensure that the XBee #1 module ```X_GRIPPER```  is connected to the Arbotix-M board. Hence, plug the external battery to the board and turn the switch on.
+
+* Search the XBee #1 module ```X_GRIPPER``` by clicking on ```Discover radio nodes in the same network```. Once you find click on ```Add selected device```.
+
+* Select the Console icon to view the console. Click ```Open```.
+![alt text](https://spin.atomicobject.com/wp-content/uploads/20160628125254/XBee_console-590x354.png)
+
+* Now you are ready to command the gripper:
+
+  * Sending a serial command of "C or c" will close the gripper
+  * The gripper stops at the contact (predefined threshold)
+  * Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
+  * Sending a serial command of "O or o" opens the gripper

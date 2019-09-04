@@ -63,9 +63,29 @@ The XBee and the FTDI port share a hardware serial port. This means that you can
 
 ![alt text](https://learn.trossenrobotics.com/images/tutorials/arbotixM/arbotixm-power-select-vin-sq.png)
 
- This allow you to power the ArbotiX-M from the external power supply
+ This allows you to power the ArbotiX-M from the external power supply
 
-* Plug the external battery to the board
+* Plug the external battery to the board and turn the switch on
+
+* Run Arduino. 
+We need to pick the ArbotiX board from the boards menu. Select the proper board:
+```
+Tools->Board ->ArbotiX Std
+```
+Now pick the serial port. Go to
+```
+Tools ->Serial Port
+```
+and pick the serial port for the FTDI device.
+Once you have set the board and serial port, go to 
+```
+Tools ->Serial Monitor
+```
+* Now you are ready to command the gripper.
+- Sending a serial command of "C or c" will close the gripper
+- The gripper stops at the contact (predefined threshold)
+- Again sending a burst of "C or c" will increase the torque and will actuate the Paletta Hand.
+- Sending a serial command of "O or o" opens the gripper
 
 ## Command via XBees
 

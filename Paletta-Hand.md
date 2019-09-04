@@ -41,7 +41,7 @@ To add your Linux user to the dialout group:
 ```
 sudo usermod -a -G dialout <user>
 ```
-where <user> is the user you want to add to the dialout group.
+where ```<user>``` is the user you want to add to the dialout group.
 
 2. Log out and log in again with your user in the system.
 

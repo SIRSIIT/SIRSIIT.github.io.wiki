@@ -11,17 +11,24 @@
 
 In most versions of Linux, you can just plug your board in via USB and everything will work, but it is very quiet about it, not giving you any notification that the device is ready. There are many ways to check this, the easiest being to open the Arduino IDE and check under Serial Port for ttyUSB0, but we'd like to show you an easy and definitive way you can check in a terminal.
 
-* Open up a terminal window. You can usually find the Terminal application under:
-```
-Applications -> System Tools (or Utilities) -> Terminal
-```
-* Once you have a terminal open, you can list out the serial ports. To do this type:
+* Open up a terminal window and type:
 ```
 ls /dev | grep ttyU
 ```
 This will list the contents of the /dev directory that start with 'ttyU'. Once you hit enter, this command should return:
 ```
 ttyUSB0
+```
+## Setting up the InterbotiX Tools and Libraries
+
+First download the Tools and Libraries ZIP file. In this .zip file, there will be two folders:
+* ***libraries*** -this folder contains libraries that will add functionality to your Arduino.
+* ***hardware***-this folder contains the hardware definitions that the Arduino IDE needs to communicate with the ArbotiX-M
+
+To install these files you will move these 2 folders into your 'Arduino' user folder. This is NOT the folder where the Arduino IDE itself is located. 
+This is the path to your 'Arduino' folder.
+```
+~/Arduino/
 ```
 
 # Usage:

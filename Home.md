@@ -6,4 +6,5 @@
 ## [ATI](ATI)
 ## [Force Dimension Haptic Devices](Haptic)
 ## [Pisa/IIT Hand](Pisa-IIT-hand)
+## [Paletta Hand](Paletta Hand)
 ## [Kinect2](Kinect2)

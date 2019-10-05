@@ -15,6 +15,6 @@ cd ~/ros_git/src/libfreenect2/build/bin/
 ./Protonect
  ```
 - Clone the [repository](https://github.com/code-iai/iai_kinect2) for using the Kinect One (Kinect v2) in ROS.
-- `roslaunch kinect2_bridge kinect2_bridge.launch`
-- If you need to calibrate the Kinect use this (tutorial)[https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration].
-- Use the [sirsiit_vision](https://github.com/SIRSIIT/sirsiit_vision) repository 
+- If you need to calibrate the Kinect use this [tutorial](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration).
+- Open a terminal and type `roslaunch kinect2_bridge kinect2_bridge.launch` to launch the Kinect on a ROS node.
+- Use the [sirsiit_vision](https://github.com/SIRSIIT/sirsiit_vision) repository to start playing ;) 
